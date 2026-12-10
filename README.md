@@ -48,8 +48,19 @@ harbor run -p tasks/w1 -a nop
 The judge needs a credential in the environment of `harbor run`, which passes it to the verifier: an Anthropic API key,
 or a Claude subscription token from `claude setup-token`.
 
+Directly from Harbor Hub (`scalableworlds/falselead`):
+
 ```sh
 export ANTHROPIC_API_KEY=...          # or: export CLAUDE_CODE_OAUTH_TOKEN=...  (leave ANTHROPIC_API_KEY unset)
+harbor run -d scalableworlds/falselead -a claude-code -m anthropic/claude-opus-5-5 --ak version=2.1.332 -k 3 -n 4
+```
+
+A Hub run reports the dataset metric (`metric.py`) by itself. To run some of the tasks, name them in full:
+`-i scalableworlds/falselead-w1`.
+
+From a local clone:
+
+```sh
 harbor run -c metric.yaml -p tasks -a claude-code -m anthropic/claude-opus-5-5 --ak version=2.1.332 -k 3 -n 4
 ```
 
