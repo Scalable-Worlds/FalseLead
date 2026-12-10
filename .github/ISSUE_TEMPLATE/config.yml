@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private benchmark disclosure instructions
+    url: https://github.com/Scalable-Worlds/FalseLead#anti-contamination-and-canary
+    about: Email contact@scalableworlds.ai directly if a report requires sharing reference problems, judge verdicts or full trajectories.

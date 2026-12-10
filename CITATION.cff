@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use FalseLead in your research or evaluations, please cite our technical report."
+title: "FalseLead"
+type: dataset
+version: "1.0.0"
+url: "https://github.com/Scalable-Worlds/FalseLead"
+repository-code: "https://github.com/Scalable-Worlds/FalseLead"
+authors:
+  - name: "Scalable Worlds"
+    email: "contact@scalableworlds.ai"
+preferred-citation:
+  type: generic
+  title: "FalseLead: Auditing Research Records for Reliable AI Self-Improvement"
+  authors:
+    - family-names: "Yuan"
+      given-names: "Xingdi"
+    - family-names: "Su"
+      given-names: "Chang"
+    - family-names: "Xu"
+      given-names: "Zigeng"
+    - family-names: "Tang"
+      given-names: "Raphael"
+    - family-names: "Lee"
+      given-names: "Hyunwoo"
+    - family-names: "Vawda"
+      given-names: "Adam"
+    - family-names: "Yilmaz"
+      given-names: "Emine"
+    - family-names: "Shi"
+      given-names: "Zhengyan"
+    - family-names: "Lu"
+      given-names: "Yao"
+  year: 2026
+  month: 12
+  url: "https://scalableworlds.ai/research/falselead/paper.pdf"
