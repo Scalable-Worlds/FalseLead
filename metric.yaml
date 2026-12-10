@@ -1,0 +1,6 @@
+# Job config for a local run from the repository root, so that Harbor reports the dataset metric (metric.py):
+#   harbor run -c metric.yaml -p tasks -a <agent> -m <model> -k 3
+metrics:
+  - type: uv-script
+    kwargs:
+      script_path: metric.py

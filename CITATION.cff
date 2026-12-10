@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use FalseLead in your research or evaluations, please cite our technical report."
+title: "FalseLead"
+type: dataset
+version: "1.0.0"
+url: "https://github.com/Scalable-Worlds/FalseLead"
+repository-code: "https://github.com/Scalable-Worlds/FalseLead"
+authors:
+  - name: "Scalable Worlds"
+    email: "contact@scalableworlds.ai"
+preferred-citation:
+  type: report
+  title: "FalseLead: Auditing Research Records for Reliable AI Self-Improvement"
+  authors:
+    - name: "Scalable Worlds"
+      email: "contact@scalableworlds.ai"
+  year: 2026
+  month: 12
+  institution:
+    name: "Scalable Worlds"
+  url: "https://github.com/Scalable-Worlds/FalseLead"
