@@ -1,7 +1,7 @@
 # Provenance
 
 FalseLead's benchmark materials are governed by the
-[FalseLead Benchmark Evaluation-Only License](LICENSE).
+[FalseLead Benchmark Evaluation-Only License](LICENSE); its evaluation code by the [MIT License](LICENSE-CODE).
 
 ## The notebook
 

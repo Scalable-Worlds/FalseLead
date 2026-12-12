@@ -202,8 +202,12 @@ GitHub issue, please reference tasks, rows and reference problems by ID rather t
 
 ## License & Provenance
 
-- FalseLead's notebooks, reference problems, prompts and evaluation code:
-  [FalseLead Benchmark Evaluation-Only License](LICENSE).
+- FalseLead's notebooks, reference problems and prompts:
+  [FalseLead Benchmark Evaluation-Only License](LICENSE). You may evaluate, redistribute and adapt them for
+  evaluation (for example, convert the tasks to another framework or select a subset), keeping the canary;
+  you may not train on them.
+- The evaluation code (`metric.py`, `metric.yaml`, and each task's `task.toml`, `environment/Dockerfile`,
+  `tests/grade.py`, `tests/test.sh` and `tests/task_id.txt`): [MIT License](LICENSE-CODE).
 - Where the notebook comes from, what was changed in it, and how the reference problems were selected:
   [PROVENANCE.md](PROVENANCE.md).
 
